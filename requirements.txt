@@ -1,0 +1,72 @@
+# Django核心框架
+Django==5.2
+djangorestframework==3.15.2
+django-cors-headers==4.3.1
+django-extensions==3.2.3
+
+# 异步和WebSocket支持
+channels==4.0.0
+channels-redis==4.1.0
+websockets==12.0
+
+# 数据处理和分析
+pandas==2.2.3
+numpy==1.24.0
+python-binance==1.0.19
+ta-lib==0.4.19
+
+# Redis和缓存
+redis==5.0.1
+django-redis==5.4.0
+
+# 后台任务处理
+celery==5.3.4
+flower==2.0.1
+
+# AI和机器学习
+openai==1.3.7
+scikit-learn==1.3.2
+
+# 数据库
+psycopg2-binary==2.9.9
+dj-database-url==2.1.0
+
+# HTTP请求和API
+requests==2.31.0
+aiohttp==3.9.1
+
+# 时间和时区处理
+pytz==2023.3
+python-dateutil==2.8.2
+
+# 加密和安全
+cryptography==41.0.7
+python-decouple==3.8
+
+# 通知和邮件
+django-anymail==10.2
+
+# 开发和调试工具
+django-debug-toolbar==4.2.0
+ipython==8.18.1
+
+# 测试
+pytest==7.4.3
+pytest-django==4.7.0
+coverage==7.3.2
+
+# 生产环境
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# 数据可视化 (Python后端支持)
+plotly==5.17.0
+
+# 文档生成
+mkdocs==1.5.3
+mkdocs-material==9.4.8
+
+# 代码质量
+black==23.11.0
+flake8==6.1.0
+isort==5.12.0
